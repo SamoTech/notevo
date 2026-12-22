@@ -22,19 +22,19 @@
 ---
 
 <!-- DEVLENS:START -->
-![DevLens Health](https://img.shields.io/badge/DevLens%20Health-82%2F100-brightgreen?style=flat-square&logo=github) **Overall health: 82/100** — *Last updated: 2026-04-14*
+![DevLens Health](https://img.shields.io/badge/DevLens%20Health-52%2F100-yellow?style=flat-square&logo=github) **Overall health: 52/100** — *Last updated: 2026-12-22*
 
 | Dimension | Progress | Score | Weight |
 |---|---|---|---|
 | 📝 **README Quality** | `███████░░░` | ![72](https://img.shields.io/badge/72-green?style=flat-square) | 20% |
-| 🔥 **Commit Activity** | `██████████` | ![100](https://img.shields.io/badge/100-brightgreen?style=flat-square) | 20% |
-| 🌿 **Repo Freshness** | `██████████` | ![100](https://img.shields.io/badge/100-brightgreen?style=flat-square) | 15% |
-| 📚 **Documentation** | `█████░░░░░` | ![48](https://img.shields.io/badge/48-yellow?style=flat-square) | 15% |
-| ⚙️ **CI/CD Setup** | `██████████` | ![100](https://img.shields.io/badge/100-brightgreen?style=flat-square) | 15% |
+| 🔥 **Commit Activity** | `░░░░░░░░░░` | ![0](https://img.shields.io/badge/0-red?style=flat-square) | 20% |
+| 🌿 **Repo Freshness** | `██████████` | ![100](https://img.shields.io/badge/100-brightgreen?style=flat-square) | 10% |
+| 📚 **Documentation** | `█████░░░░░` | ![51](https://img.shields.io/badge/51-yellow?style=flat-square) | 10% |
+| ⚙️ **CI/CD Setup** | `██████████` | ![100](https://img.shields.io/badge/100-brightgreen?style=flat-square) | 10% |
 | 🎯 **Issue Response** | `██████████` | ![100](https://img.shields.io/badge/100-brightgreen?style=flat-square) | 10% |
 | ⭐ **Community Signal** | `█░░░░░░░░░` | ![10](https://img.shields.io/badge/10-red?style=flat-square) | 5% |
-
-Improving the documentation score from its current 48/100 can significantly boost the overall health score of the DevLens repository.
+| 🔀 **PR Velocity** | `██░░░░░░░░` | ![25](https://img.shields.io/badge/25-red?style=flat-square) | 10% |
+| 🔐 **Security** | `░░░░░░░░░░` | ![0](https://img.shields.io/badge/0-red?style=flat-square) | 5% |
 <!-- DEVLENS:END -->
 
 ---
