@@ -13,6 +13,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "caniuse-lite": "1.0.30001700",
     "next": "^15.3.0",
     "react": "19.1.2",
     "react-dom": "19.1.2",
@@ -48,6 +49,6 @@
     "@types/jsdom": "^21.1.7"
   },
   "overrides": {
-    "caniuse-lite": "^1.0.30001700"
+    "caniuse-lite": "1.0.30001700"
   }
 }
