@@ -1,6 +1,8 @@
 import type { NextConfig } from 'next'
 
 const nextConfig: NextConfig = {
+  // Avoid runtime image transformations on Vercel's free plan.
+  images: { unoptimized: true },
   reactStrictMode: true,
   experimental: {
     typedRoutes: true,
