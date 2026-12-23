@@ -6,6 +6,12 @@ on:
     paths-ignore:
       - 'README.md'
   workflow_dispatch:
+    inputs:
+      pr_pilot:
+        description: 'Test generated PRs (requires maintainer approval to run PR checks)'
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -19,7 +25,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4.2.2
       - name: Prepare isolated README branch
-        if: vars.GENERATED_PR_MODE == 'enabled'
+        if: github.event_name == 'workflow_dispatch' && inputs.pr_pilot && vars.GENERATED_PR_MODE == 'enabled'
         id: target
         run: |
           set -euo pipefail
@@ -35,7 +41,7 @@ jobs:
           badge_style: flat-square
           update_readme: 'true'
   publish:
-    if: vars.GENERATED_PR_MODE == 'enabled'
+    if: github.event_name == 'workflow_dispatch' && inputs.pr_pilot && vars.GENERATED_PR_MODE == 'enabled'
     needs: devlens
     runs-on: ubuntu-latest
     timeout-minutes: 30
